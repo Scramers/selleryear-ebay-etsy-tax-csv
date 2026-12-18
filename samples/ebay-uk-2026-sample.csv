@@ -1,0 +1,25 @@
+﻿--,--,--,--,--,--,--,--,--,--,--,--,--
+Notes
+Gross transaction amount: The total payment for a transaction before any fees or credits are applied.
+Gross transaction amounts and fees are listed in the transaction currency. Net amounts are listed in the payout currency.
+All fee amounts shown include taxes.
+""
+Transaction report
+This report includes transaction type,"order, refund, claim, payment dispute, postage label, charge, transfer, hold, other fee, adjustment, purchase, payout, secondary payout, withheld tax, reserve "
+Seller,fixture_seller_uk
+Amount,-0.83 GBP
+Transaction creation date,Type,Order number,Legacy order ID,Buyer username,Buyer name,Post to city,Post to province/region/state,Post to postcode,Post to country,Net amount,Payout currency,Payout date,Payout ID,Payout method,Payout status,Reason for hold,Item ID,Transaction ID,Item title,Custom label,Quantity,Item subtotal,Postage and packaging,Seller collected tax,eBay collected tax,Seller specified VAT rate,Final value fee – fixed,Final value fee – variable,Regulatory operating fee,Very high 'item not as described' fee,Below standard performance fee,International fee,Gross transaction amount,Transaction currency,Exchange rate,Reference ID,Description
+3 Jun 2026,Payout,--,--,--,--,--,--,--,--,-64.5,GBP,--,7800000003,Example Bank plc *9876,Funds sent,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,-64.5,GBP,--,Bank reference ID EXUK00000003,Scheduled payout. Usually arrive in 1-3 business days.
+1 Jun 2026,Order,21-15004-20004,21-15004-20004,uk_buyer_one,Robin Example,Leeds,West Yorkshire,LS1 1AA,GB,80.04,GBP,3 Jun 2026,7800000003,Example Bank plc *9876,Funds sent,--,306500000004,10080000000004,Hornby OO Gauge Locomotive,--,1,87.5,4.99,--,--,20%,-0.3,-11.83,-0.32,--,--,--,92.49,GBP,--,--,--
+1 Jun 2026,Postage label,21-15004-20004,21-15004-20004,--,--,--,--,--,--,-4.1,GBP,3 Jun 2026,7800000003,Example Bank plc *9876,Funds sent,--,--,--,--,--,--,--,--,--,--,20%,--,--,--,--,--,--,-4.1,GBP,--,Tracking no. AA000000002GB,Royal Mail
+31 May 2026,Other fee,--,--,--,--,--,--,--,--,-19.99,GBP,3 Jun 2026,7800000003,Example Bank plc *9876,Funds sent,--,--,--,--,--,--,--,--,--,--,20%,--,--,--,--,--,--,-19.99,GBP,--,FEE-7800000000004_11,Shop (Basic): Subscription Fee May 31-Jun 29 
+6 May 2026,Payout,--,--,--,--,--,--,--,--,-91.2,GBP,--,7800000002,Example Bank plc *9876,Funds sent,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,-91.2,GBP,--,Bank reference ID EXUK00000002,Scheduled payout. Usually arrive in 1-3 business days.
+4 May 2026,Order,21-15003-20003,21-15003-20003,ie_buyer_three,Chris Dummy,Dublin,Dublin,D02 X285,IE,19.25,GBP,6 May 2026,7800000002,Example Bank plc *9876,Funds sent,--,306500000003,10080000000003,Vintage Ordnance Survey Map Set,--,1,22.5,3.95,--,--,0%,-0.3,-3.38,-0.09,--,--,-3.43,26.45,GBP,--,--,--
+4 May 2026,Other fee,--,--,--,--,--,--,--,--,-0.42,GBP,6 May 2026,7800000002,Example Bank plc *9876,Funds sent,--,306500000003,--,--,--,--,--,--,--,--,20%,--,--,--,--,--,--,-0.42,GBP,--,FEE-7800000000003_11,Promoted Offsite fee 
+28 Apr 2026,Refund,21-15001-20001,21-15001-20001,uk_buyer_one,Robin Example,Leeds,West Yorkshire,LS1 1AA,GB,-43.12,GBP,6 May 2026,7800000002,Example Bank plc *9876,Funds sent,--,--,--,KTM Style Graphics Kit,--,--,--,--,--,--,20%,0.3,6.4,0.17,--,--,--,-49.99,GBP,--,Cancellation ID 5500000001,--
+21 Apr 2026,Order,21-15002-20002,21-15002-20002,uk_buyer_two,Sam Placeholder,Bristol,Bristol,BS1 1AA,GB,123.47,GBP,6 May 2026,7800000002,Example Bank plc *9876,Funds sent,--,306500000002,10080000000002,Yamaha Plastics Kit Blue,--,1,129.5,12.99,--,--,20%,-0.3,-18.23,-0.49,--,--,--,142.49,GBP,--,--,--
+21 Apr 2026,Other fee,21-15002-20002,21-15002-20002,--,--,--,--,--,--,-1.88,GBP,6 May 2026,7800000002,Example Bank plc *9876,Funds sent,--,306500000002,--,--,--,--,--,--,--,--,20%,--,--,--,--,--,--,-1.88,GBP,--,FEE-7800000000002_11,Promoted Listings - General fee 
+9 Apr 2026,Payout,--,--,--,--,--,--,--,--,-38,GBP,--,7800000001,Example Bank plc *9876,Funds sent,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,-38,GBP,--,Bank reference ID EXUK00000001,Scheduled payout. Usually arrive in 1-3 business days.
+8 Apr 2026,Postage label,21-15001-20001,21-15001-20001,--,--,--,--,--,--,-3.45,GBP,9 Apr 2026,7800000001,Example Bank plc *9876,Funds sent,--,--,--,--,--,--,--,--,--,--,20%,--,--,--,--,--,--,-3.45,GBP,--,Tracking no. AA000000001GB,Royal Mail
+7 Apr 2026,Order,21-15001-20001,21-15001-20001,uk_buyer_one,Robin Example,Leeds,West Yorkshire,LS1 1AA,GB,43.13,GBP,9 Apr 2026,7800000001,Example Bank plc *9876,Funds sent,--,306500000001,10080000000001,KTM Style Graphics Kit,--,1,49.99,0,--,--,20%,-0.3,-6.39,-0.17,--,--,--,49.99,GBP,--,--,--
+7 Apr 2026,Other fee,--,--,--,--,--,--,--,--,-0.06,GBP,9 Apr 2026,7800000001,Example Bank plc *9876,Funds sent,--,306500000001,--,--,--,--,--,--,--,--,20%,--,--,--,--,--,--,-0.06,GBP,--,FEE-7800000000001_11,Insertion fee 

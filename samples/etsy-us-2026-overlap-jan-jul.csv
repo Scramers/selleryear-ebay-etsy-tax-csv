@@ -1,0 +1,208 @@
+Date,Type,Title,Info,Currency,Amount,Fees & Taxes,Net,Tax Details
+01/01/2026,Fee,Listing fee,Listing #1400000001,USD,-0.20,--,-0.20,--
+01/01/2026,Fee,Renewal fee,Listing #1400000002,USD,-0.20,--,-0.20,--
+01/01/2026,Fee,Listing fee,Listing #1400000003,USD,-0.20,--,-0.20,--
+01/01/2026,Fee,Listing fee,Listing #1400000004,USD,-0.20,--,-0.20,--
+01/01/2026,Fee,Listing fee,Listing #1400000004,USD,-0.20,--,-0.20,--
+01/02/2026,Sale,Payment for Order #3100000001,,USD,34.00,-1.35,32.65,--
+01/02/2026,Tax,Sales tax paid by buyer (NY),Order #3100000001,USD,2.72,--,2.72,NY sales tax collected by Etsy
+01/02/2026,Fee,Transaction fee: Linen Tea Towel Set,Order #3100000001,USD,-2.21,--,-2.21,--
+01/07/2026,Sale,Payment for Order #3100000002,,USD,27.95,-1.15,26.80,--
+01/07/2026,Tax,Sales tax paid by buyer (TX),Order #3100000002,USD,2.31,--,2.31,TX sales tax collected by Etsy
+01/07/2026,Fee,Transaction fee: Soy Candle - Cedar,Order #3100000002,USD,-1.43,--,-1.43,--
+01/07/2026,Fee,Transaction fee: Shipping,Order #3100000002,USD,-0.38,--,-0.38,--
+01/08/2026,Shipping,Shipping label - USPS Ground Advantage #3100000002,Order #3100000002,USD,-4.85,--,-4.85,--
+01/08/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+01/10/2026,Sale,Payment for Order #3100000003,,USD,65.00,-2.32,62.68,--
+01/10/2026,Tax,Sales tax paid by buyer (WA),Order #3100000003,USD,4.23,--,4.23,WA sales tax collected by Etsy
+01/10/2026,Fee,Transaction fee: Macrame Wall Hanging,Order #3100000003,USD,-4.22,--,-4.22,--
+01/13/2026,Refund,Refund for Order #3100000002,Order #3100000002,USD,-27.95,1.15,-26.80,--
+01/13/2026,Tax,Sales tax refund (TX),Order #3100000002,USD,-2.31,--,-2.31,--
+01/13/2026,Fee,Transaction fee credit: Soy Candle - Cedar,Order #3100000002,USD,1.43,--,1.43,--
+01/14/2026,Deposit,Deposit to bank account ending in 4321,,USD,-86.62,--,-86.62,--
+01/15/2026,Marketing,Offsite Ads fee for Order #3100000004,Order #3100000004,USD,-3.60,--,-3.60,--
+01/16/2026,Sale,Payment for Order #3100000004,,USD,63.95,-2.27,61.68,--
+01/16/2026,Tax,Sales tax paid by buyer (OH),Order #3100000004,USD,3.68,--,3.68,OH sales tax collected by Etsy
+01/16/2026,Fee,Transaction fee: Personalized Cutting Board,Order #3100000004,USD,-3.77,--,-3.77,--
+01/16/2026,Fee,Transaction fee: Shipping,Order #3100000004,USD,-0.38,--,-0.38,--
+01/17/2026,Shipping,Shipping label - USPS Ground Advantage #3100000004,Order #3100000004,USD,-7.30,--,-7.30,--
+01/18/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+01/26/2026,Fee,Regulatory Operating fee,,USD,-0.25,--,-0.25,--
+01/27/2026,Marketing,Etsy Ads,,USD,-1.50,--,-1.50,--
+01/27/2026,Deposit,Deposit to bank account ending in 4321,,USD,-45.56,--,-45.56,--
+02/01/2026,Fee,Listing fee,Listing #1400000005,USD,-0.20,--,-0.20,--
+02/01/2026,Fee,Renewal fee,Listing #1400000006,USD,-0.20,--,-0.20,--
+02/01/2026,Fee,Listing fee,Listing #1400000007,USD,-0.20,--,-0.20,--
+02/01/2026,Fee,Renewal fee,Listing #1400000008,USD,-0.20,--,-0.20,--
+02/01/2026,Fee,Listing fee,Listing #1400000009,USD,-0.20,--,-0.20,--
+02/01/2026,Fee,Listing fee,Listing #1400000009,USD,-0.20,--,-0.20,--
+02/02/2026,Sale,Payment for Order #3100000005,,USD,27.95,-1.15,26.80,--
+02/02/2026,Tax,Sales tax paid by buyer (TX),Order #3100000005,USD,2.31,--,2.31,TX sales tax collected by Etsy
+02/02/2026,Fee,Transaction fee: Soy Candle - Cedar,Order #3100000005,USD,-1.43,--,-1.43,--
+02/02/2026,Fee,Transaction fee: Shipping,Order #3100000005,USD,-0.38,--,-0.38,--
+02/03/2026,Shipping,Shipping label - USPS Ground Advantage #3100000005,Order #3100000005,USD,-4.85,--,-4.85,--
+02/07/2026,Sale,Payment for Order #3100000006,,USD,65.00,-2.32,62.68,--
+02/07/2026,Tax,Sales tax paid by buyer (WA),Order #3100000006,USD,4.23,--,4.23,WA sales tax collected by Etsy
+02/07/2026,Fee,Transaction fee: Macrame Wall Hanging,Order #3100000006,USD,-4.22,--,-4.22,--
+02/08/2026,Shipping,Shipping label - USPS Ground Advantage #3100000006,Order #3100000006,USD,-4.85,--,-4.85,--
+02/08/2026,Marketing,Etsy Ads,,USD,-1.50,--,-1.50,--
+02/11/2026,Sale,Payment for Order #3100000007,,USD,63.95,-2.27,61.68,--
+02/11/2026,Tax,Sales tax paid by buyer (OH),Order #3100000007,USD,3.68,--,3.68,OH sales tax collected by Etsy
+02/11/2026,Fee,Transaction fee: Personalized Cutting Board,Order #3100000007,USD,-3.77,--,-3.77,--
+02/11/2026,Fee,Transaction fee: Shipping,Order #3100000007,USD,-0.38,--,-0.38,--
+02/12/2026,Shipping,Shipping label - USPS Ground Advantage #3100000007,Order #3100000007,USD,-4.85,--,-4.85,--
+02/14/2026,Deposit,Deposit to bank account ending in 4321,,USD,-133.95,--,-133.95,--
+02/16/2026,Sale,Payment for Order #3100000008,,USD,84.00,-2.97,81.03,--
+02/16/2026,Tax,Sales tax paid by buyer (CA),Order #3100000008,USD,6.93,--,6.93,CA sales tax collected by Etsy
+02/16/2026,Fee,Transaction fee: Silver Hoop Earrings,Order #3100000008,USD,-5.46,--,-5.46,--
+02/17/2026,Shipping,Shipping label - USPS Ground Advantage #3100000008,Order #3100000008,USD,-7.30,--,-7.30,--
+02/18/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+02/20/2026,Sale,Payment for Order #3100000009,,USD,35.95,-1.41,34.54,--
+02/20/2026,Tax,Sales tax paid by buyer (NY),Order #3100000009,USD,2.88,--,2.88,NY sales tax collected by Etsy
+02/20/2026,Fee,Transaction fee: Watercolor Print 8x10,Order #3100000009,USD,-1.95,--,-1.95,--
+02/20/2026,Fee,Transaction fee: Shipping,Order #3100000009,USD,-0.38,--,-0.38,--
+02/21/2026,Shipping,Shipping label - USPS Ground Advantage #3100000009,Order #3100000009,USD,-6.12,--,-6.12,--
+02/26/2026,Fee,Regulatory Operating fee,,USD,-0.18,--,-0.18,--
+02/27/2026,Marketing,Etsy Ads,,USD,-2.25,--,-2.25,--
+02/27/2026,Deposit,Deposit to bank account ending in 4321,,USD,-98.74,--,-98.74,--
+03/01/2026,Fee,Listing fee,Listing #1400000010,USD,-0.20,--,-0.20,--
+03/01/2026,Fee,Renewal fee,Listing #1400000011,USD,-0.20,--,-0.20,--
+03/01/2026,Fee,Listing fee,Listing #1400000012,USD,-0.20,--,-0.20,--
+03/01/2026,Fee,Listing fee,Listing #1400000012,USD,-0.20,--,-0.20,--
+03/03/2026,Sale,Payment for Order #3100000010,,USD,65.00,-2.32,62.68,--
+03/03/2026,Tax,Sales tax paid by buyer (WA),Order #3100000010,USD,4.23,--,4.23,WA sales tax collected by Etsy
+03/03/2026,Fee,Transaction fee: Macrame Wall Hanging,Order #3100000010,USD,-4.22,--,-4.22,--
+03/07/2026,Sale,Payment for Order #3100000011,,USD,63.95,-2.27,61.68,--
+03/07/2026,Tax,Sales tax paid by buyer (OH),Order #3100000011,USD,3.68,--,3.68,OH sales tax collected by Etsy
+03/07/2026,Fee,Transaction fee: Personalized Cutting Board,Order #3100000011,USD,-3.77,--,-3.77,--
+03/07/2026,Fee,Transaction fee: Shipping,Order #3100000011,USD,-0.38,--,-0.38,--
+03/08/2026,Shipping,Shipping label - USPS Ground Advantage #3100000011,Order #3100000011,USD,-4.85,--,-4.85,--
+03/08/2026,Marketing,Etsy Ads,,USD,-2.25,--,-2.25,--
+03/12/2026,Sale,Payment for Order #3100000012,,USD,84.00,-2.97,81.03,--
+03/12/2026,Tax,Sales tax paid by buyer (CA),Order #3100000012,USD,6.93,--,6.93,CA sales tax collected by Etsy
+03/12/2026,Fee,Transaction fee: Silver Hoop Earrings,Order #3100000012,USD,-5.46,--,-5.46,--
+03/14/2026,Deposit,Deposit to bank account ending in 4321,,USD,-198.50,--,-198.50,--
+03/15/2026,Marketing,Offsite Ads fee for Order #3100000012,Order #3100000012,USD,-5.40,--,-5.40,--
+03/18/2026,Marketing,Etsy Ads,,USD,-1.00,--,-1.00,--
+03/20/2026,Fee,Etsy Plus subscription,,USD,-10.00,--,-10.00,--
+03/26/2026,Fee,Regulatory Operating fee,,USD,-0.18,--,-0.18,--
+03/27/2026,Marketing,Etsy Ads,,USD,-2.25,--,-2.25,--
+04/01/2026,Fee,Listing fee,Listing #1400000013,USD,-0.20,--,-0.20,--
+04/01/2026,Fee,Renewal fee,Listing #1400000014,USD,-0.20,--,-0.20,--
+04/01/2026,Fee,Listing fee,Listing #1400000015,USD,-0.20,--,-0.20,--
+04/01/2026,Fee,Listing fee,Listing #1400000016,USD,-0.20,--,-0.20,--
+04/01/2026,Fee,Listing fee,Listing #1400000016,USD,-0.20,--,-0.20,--
+04/02/2026,Sale,Payment for Order #3100000013,,USD,63.95,-2.27,61.68,--
+04/02/2026,Tax,Sales tax paid by buyer (OH),Order #3100000013,USD,3.68,--,3.68,OH sales tax collected by Etsy
+04/02/2026,Fee,Transaction fee: Personalized Cutting Board,Order #3100000013,USD,-3.77,--,-3.77,--
+04/02/2026,Fee,Transaction fee: Shipping,Order #3100000013,USD,-0.38,--,-0.38,--
+04/03/2026,Shipping,Shipping label - USPS Ground Advantage #3100000013,Order #3100000013,USD,-6.12,--,-6.12,--
+04/06/2026,Sale,Payment for Order #3100000014,,USD,84.00,-2.97,81.03,--
+04/06/2026,Tax,Sales tax paid by buyer (CA),Order #3100000014,USD,6.93,--,6.93,CA sales tax collected by Etsy
+04/06/2026,Fee,Transaction fee: Silver Hoop Earrings,Order #3100000014,USD,-5.46,--,-5.46,--
+04/07/2026,Shipping,Shipping label - USPS Ground Advantage #3100000014,Order #3100000014,USD,-6.12,--,-6.12,--
+04/08/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+04/11/2026,Sale,Payment for Order #3100000015,,USD,35.95,-1.41,34.54,--
+04/11/2026,Tax,Sales tax paid by buyer (NY),Order #3100000015,USD,2.88,--,2.88,NY sales tax collected by Etsy
+04/11/2026,Fee,Transaction fee: Watercolor Print 8x10,Order #3100000015,USD,-1.95,--,-1.95,--
+04/11/2026,Fee,Transaction fee: Shipping,Order #3100000015,USD,-0.38,--,-0.38,--
+04/12/2026,Shipping,Shipping label - USPS Ground Advantage #3100000015,Order #3100000015,USD,-7.30,--,-7.30,--
+04/14/2026,Deposit,Deposit to bank account ending in 4321,,USD,-136.43,--,-136.43,--
+04/15/2026,Sale,Payment for Order #3100000016,,USD,81.50,-2.89,78.61,--
+04/15/2026,Tax,Sales tax paid by buyer (TX),Order #3100000016,USD,6.72,--,6.72,TX sales tax collected by Etsy
+04/15/2026,Fee,Transaction fee: Knitted Baby Blanket,Order #3100000016,USD,-5.07,--,-5.07,--
+04/15/2026,Fee,Transaction fee: Gift wrap,Order #3100000016,USD,-0.22,--,-0.22,--
+04/16/2026,Shipping,Shipping label - USPS Ground Advantage #3100000016,Order #3100000016,USD,-4.85,--,-4.85,--
+04/18/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+04/26/2026,Fee,Regulatory Operating fee,,USD,-0.18,--,-0.18,--
+04/27/2026,Marketing,Etsy Ads,,USD,-1.00,--,-1.00,--
+04/27/2026,Deposit,Deposit to bank account ending in 4321,,USD,-71.01,--,-71.01,--
+05/01/2026,Fee,Listing fee,Listing #1400000017,USD,-0.20,--,-0.20,--
+05/01/2026,Fee,Renewal fee,Listing #1400000018,USD,-0.20,--,-0.20,--
+05/01/2026,Fee,Listing fee,Listing #1400000019,USD,-0.20,--,-0.20,--
+05/01/2026,Fee,Renewal fee,Listing #1400000020,USD,-0.20,--,-0.20,--
+05/01/2026,Fee,Listing fee,Listing #1400000021,USD,-0.20,--,-0.20,--
+05/01/2026,Fee,Listing fee,Listing #1400000021,USD,-0.20,--,-0.20,--
+05/04/2026,Sale,Payment for Order #3100000017,,USD,84.00,-2.97,81.03,--
+05/04/2026,Tax,Sales tax paid by buyer (CA),Order #3100000017,USD,6.93,--,6.93,CA sales tax collected by Etsy
+05/04/2026,Fee,Transaction fee: Silver Hoop Earrings,Order #3100000017,USD,-5.46,--,-5.46,--
+05/08/2026,Sale,Payment for Order #3100000018,,USD,35.95,-1.41,34.54,--
+05/08/2026,Tax,Sales tax paid by buyer (NY),Order #3100000018,USD,2.88,--,2.88,NY sales tax collected by Etsy
+05/08/2026,Fee,Transaction fee: Watercolor Print 8x10,Order #3100000018,USD,-1.95,--,-1.95,--
+05/08/2026,Fee,Transaction fee: Shipping,Order #3100000018,USD,-0.38,--,-0.38,--
+05/08/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+05/09/2026,Shipping,Shipping label - USPS Ground Advantage #3100000018,Order #3100000018,USD,-7.30,--,-7.30,--
+05/11/2026,Sale,Payment for Order #3100000019,,USD,81.50,-2.89,78.61,--
+05/11/2026,Tax,Sales tax paid by buyer (TX),Order #3100000019,USD,6.72,--,6.72,TX sales tax collected by Etsy
+05/11/2026,Fee,Transaction fee: Knitted Baby Blanket,Order #3100000019,USD,-5.07,--,-5.07,--
+05/11/2026,Fee,Transaction fee: Gift wrap,Order #3100000019,USD,-0.22,--,-0.22,--
+05/14/2026,Refund,Refund for Order #3100000018,Order #3100000018,USD,-35.95,1.41,-34.54,--
+05/14/2026,Tax,Sales tax refund (NY),Order #3100000018,USD,-2.88,--,-2.88,--
+05/14/2026,Fee,Transaction fee credit: Watercolor Print 8x10,Order #3100000018,USD,1.95,--,1.95,--
+05/14/2026,Deposit,Deposit to bank account ending in 4321,,USD,-150.66,--,-150.66,--
+05/15/2026,Marketing,Offsite Ads fee for Order #3100000021,Order #3100000021,USD,-3.60,--,-3.60,--
+05/16/2026,Sale,Payment for Order #3100000020,,USD,33.95,-1.33,32.62,--
+05/16/2026,Tax,Sales tax paid by buyer (WA),Order #3100000020,USD,2.21,--,2.21,WA sales tax collected by Etsy
+05/16/2026,Fee,Transaction fee: Handmade Ceramic Mug,Order #3100000020,USD,-1.82,--,-1.82,--
+05/16/2026,Fee,Transaction fee: Shipping,Order #3100000020,USD,-0.38,--,-0.38,--
+05/17/2026,Shipping,Shipping label - USPS Ground Advantage #3100000020,Order #3100000020,USD,-6.12,--,-6.12,--
+05/18/2026,Marketing,Etsy Ads,,USD,-1.00,--,-1.00,--
+05/19/2026,Sale,Payment for Order #3100000021,,USD,34.00,-1.32,32.68,--
+05/19/2026,Tax,Sales tax paid by buyer (OH),Order #3100000021,USD,1.96,--,1.96,OH sales tax collected by Etsy
+05/19/2026,Fee,Transaction fee: Linen Tea Towel Set,Order #3100000021,USD,-2.21,--,-2.21,--
+05/26/2026,Fee,Regulatory Operating fee,,USD,-0.12,--,-0.12,--
+05/27/2026,Marketing,Etsy Ads,,USD,-1.50,--,-1.50,--
+05/27/2026,Deposit,Deposit to bank account ending in 4321,,USD,-52.72,--,-52.72,--
+06/01/2026,Fee,Listing fee,Listing #1400000022,USD,-0.20,--,-0.20,--
+06/01/2026,Fee,Renewal fee,Listing #1400000023,USD,-0.20,--,-0.20,--
+06/01/2026,Fee,Listing fee,Listing #1400000024,USD,-0.20,--,-0.20,--
+06/01/2026,Fee,Listing fee,Listing #1400000024,USD,-0.20,--,-0.20,--
+06/04/2026,Sale,Payment for Order #3100000022,,USD,35.95,-1.41,34.54,--
+06/04/2026,Tax,Sales tax paid by buyer (NY),Order #3100000022,USD,2.88,--,2.88,NY sales tax collected by Etsy
+06/04/2026,Fee,Transaction fee: Watercolor Print 8x10,Order #3100000022,USD,-1.95,--,-1.95,--
+06/04/2026,Fee,Transaction fee: Shipping,Order #3100000022,USD,-0.38,--,-0.38,--
+06/05/2026,Shipping,Shipping label - USPS Ground Advantage #3100000022,Order #3100000022,USD,-4.85,--,-4.85,--
+06/08/2026,Sale,Payment for Order #3100000023,,USD,81.50,-2.89,78.61,--
+06/08/2026,Tax,Sales tax paid by buyer (TX),Order #3100000023,USD,6.72,--,6.72,TX sales tax collected by Etsy
+06/08/2026,Fee,Transaction fee: Knitted Baby Blanket,Order #3100000023,USD,-5.07,--,-5.07,--
+06/08/2026,Fee,Transaction fee: Gift wrap,Order #3100000023,USD,-0.22,--,-0.22,--
+06/08/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+06/09/2026,Shipping,Shipping label - USPS Ground Advantage #3100000023,Order #3100000023,USD,-7.30,--,-7.30,--
+06/11/2026,Sale,Payment for Order #3100000024,,USD,33.95,-1.33,32.62,--
+06/11/2026,Tax,Sales tax paid by buyer (WA),Order #3100000024,USD,2.21,--,2.21,WA sales tax collected by Etsy
+06/11/2026,Fee,Transaction fee: Handmade Ceramic Mug,Order #3100000024,USD,-1.82,--,-1.82,--
+06/11/2026,Fee,Transaction fee: Shipping,Order #3100000024,USD,-0.38,--,-0.38,--
+06/12/2026,Shipping,Shipping label - USPS Ground Advantage #3100000024,Order #3100000024,USD,-5.45,--,-5.45,--
+06/14/2026,Deposit,Deposit to bank account ending in 4321,,USD,-126.36,--,-126.36,--
+06/18/2026,Marketing,Etsy Ads,,USD,-1.50,--,-1.50,--
+06/26/2026,Fee,Regulatory Operating fee,,USD,-0.25,--,-0.25,--
+06/27/2026,Marketing,Etsy Ads,,USD,-1.00,--,-1.00,--
+07/01/2026,Fee,Listing fee,Listing #1400000025,USD,-0.20,--,-0.20,--
+07/01/2026,Fee,Renewal fee,Listing #1400000026,USD,-0.20,--,-0.20,--
+07/01/2026,Fee,Listing fee,Listing #1400000027,USD,-0.20,--,-0.20,--
+07/01/2026,Fee,Listing fee,Listing #1400000028,USD,-0.20,--,-0.20,--
+07/01/2026,Fee,Listing fee,Listing #1400000028,USD,-0.20,--,-0.20,--
+07/04/2026,Sale,Payment for Order #3100000025,,USD,81.50,-2.89,78.61,--
+07/04/2026,Tax,Sales tax paid by buyer (TX),Order #3100000025,USD,6.72,--,6.72,TX sales tax collected by Etsy
+07/04/2026,Fee,Transaction fee: Knitted Baby Blanket,Order #3100000025,USD,-5.07,--,-5.07,--
+07/04/2026,Fee,Transaction fee: Gift wrap,Order #3100000025,USD,-0.22,--,-0.22,--
+07/07/2026,Sale,Payment for Order #3100000026,,USD,33.95,-1.33,32.62,--
+07/07/2026,Tax,Sales tax paid by buyer (WA),Order #3100000026,USD,2.21,--,2.21,WA sales tax collected by Etsy
+07/07/2026,Fee,Transaction fee: Handmade Ceramic Mug,Order #3100000026,USD,-1.82,--,-1.82,--
+07/07/2026,Fee,Transaction fee: Shipping,Order #3100000026,USD,-0.38,--,-0.38,--
+07/08/2026,Shipping,Shipping label - USPS Ground Advantage #3100000026,Order #3100000026,USD,-7.30,--,-7.30,--
+07/08/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+07/12/2026,Sale,Payment for Order #3100000027,,USD,34.00,-1.32,32.68,--
+07/12/2026,Tax,Sales tax paid by buyer (OH),Order #3100000027,USD,1.96,--,1.96,OH sales tax collected by Etsy
+07/12/2026,Fee,Transaction fee: Linen Tea Towel Set,Order #3100000027,USD,-2.21,--,-2.21,--
+07/14/2026,Deposit,Deposit to bank account ending in 4321,,USD,-131.05,--,-131.05,--
+07/15/2026,Marketing,Offsite Ads fee for Order #3100000028,Order #3100000028,USD,-5.40,--,-5.40,--
+07/16/2026,Sale,Payment for Order #3100000028,,USD,49.95,-1.87,48.08,--
+07/16/2026,Tax,Sales tax paid by buyer (CA),Order #3100000028,USD,4.12,--,4.12,CA sales tax collected by Etsy
+07/16/2026,Fee,Transaction fee: Soy Candle - Cedar,Order #3100000028,USD,-2.86,--,-2.86,--
+07/16/2026,Fee,Transaction fee: Shipping,Order #3100000028,USD,-0.38,--,-0.38,--
+07/17/2026,Shipping,Shipping label - USPS Ground Advantage #3100000028,Order #3100000028,USD,-6.12,--,-6.12,--
+07/18/2026,Marketing,Etsy Ads,,USD,-2.25,--,-2.25,--
+07/26/2026,Fee,Regulatory Operating fee,,USD,-0.18,--,-0.18,--
+07/27/2026,Marketing,Etsy Ads,,USD,-3.00,--,-3.00,--
+07/27/2026,Deposit,Deposit to bank account ending in 4321,,USD,-32.01,--,-32.01,--
