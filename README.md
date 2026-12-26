@@ -2,7 +2,8 @@
 
 A free, practical guide for eBay and Etsy sellers who need to turn a year of marketplace CSV exports into clean year-end totals: gross sales, refunds, selling fees, shipping/postage labels, collected sales tax and net proceeds. It also explains why the **1099-K Box 1a** amount rarely matches what landed in your bank account.
 
-- **Try the free online version (runs 100% in your browser, nothing is uploaded):** https://selleryear.apps.grok.bot
+- **Try the free browser preview (no account required, one CSV at a time):** https://selleryear-free-preview.scramers.chatgpt.site/
+- **Free offline fallback:** [Download the standalone HTML](free-preview.html) using GitHub's Raw/download control, then open the saved file in your browser.
 - **SellerYear Pro Offline HTML tool ($12 launch price, $19 regular, one-time, instant ZIP download):** eBay + Etsy, multi-file merge, 1099-K Box 1a reconciliation, printable CPA summary and CSV export: https://payhip.com/b/Qwk9e
 
 The `samples/` folder contains **fictional** sample CSVs you can open in a spreadsheet or load into the free tool to follow along.
@@ -128,13 +129,15 @@ All sample data is **fictional**. Names such as "Alex Sample", "Taylor Dummy" an
 | [`samples/etsy-us-2026-overlap-jan-jul.csv`](samples/etsy-us-2026-overlap-jan-jul.csv) | Etsy US, Jan–Jul 2026 |
 | [`samples/etsy-us-2026-overlap-jul-dec.csv`](samples/etsy-us-2026-overlap-jul-dec.csv) | Etsy US, Jul–Dec 2026, overlaps July with the file above |
 
-Loading the two overlapping eBay US files together gives **81 raw rows, 17 duplicates removed, 64 unique rows, gross sales $1,866.22**.
+Worked multi-file reconciliation example (not a feature of the free single-file preview): the two overlapping eBay US sample files give **81 raw rows, 17 duplicates removed, 64 unique rows, gross sales $1,866.22**.
 
 ## 8. Tools
 
-### Free online version
-**https://selleryear.apps.grok.bot**
-Runs entirely in your browser. Your CSV files are not uploaded anywhere. Good for checking a file and seeing the totals.
+### Free CSV preview
+**https://selleryear-free-preview.scramers.chatgpt.site/**
+No account is required to use the three fictional built-in examples. The limited preview reads one sanitized English-format CSV locally in your browser at a time (one currency; up to 5 MB). It does not upload the CSV or reproduce the Pro multi-file, reconciliation, or export features. Review unclassified rows against the original statement.
+
+If the online preview is unavailable, [download free-preview.html](free-preview.html) from GitHub and open the saved HTML file locally. The offline fallback contains the same demo and requires no login or hosting.
 
 ### SellerYear Pro Offline
 **https://payhip.com/b/Qwk9e**
